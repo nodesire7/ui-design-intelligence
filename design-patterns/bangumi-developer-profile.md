@@ -67,3 +67,14 @@ For a developer profile with four broad disciplines, prefer a 2×2 grid of compa
 - If an external card API is degraded, remove the broken cards rather than stacking more providers. Use documented Shields.io GitHub endpoints for simple metrics, with restrained styling.
 - Keep technology categories in the Toolbox section; do not repeat the same tech logos again under About.
 - For the Focus section, use individual small SVG icons with text labels. Prefer a single-column list in Markdown if a 2-column HTML table makes mobile cells too narrow.
+
+
+## Technology toolbox pattern
+- Group tools by their role: languages, frontend/application, data, infrastructure, engineering workflow.
+- Keep the number of groups small and the category names meaningful.
+- Use recognizable public SVG brand icons at a consistent 24–32px size, with the technology name as readable text.
+- Keep runtime tools (for example Node.js) distinct from frontend frameworks.
+- Do not show a technology merely because it is fashionable; include it only when supported by actual project use or an explicit user statement.
+- Avoid a dense wall of logos, skill-level meters, and decorative progress bars.
+- Use a custom section-heading SVG if it adds identity, but keep all technology names as text so they wrap naturally on mobile.
+- Verify every external icon URL before committing.
