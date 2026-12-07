@@ -101,3 +101,11 @@ For a developer profile with four broad disciplines, prefer a 2×2 grid of compa
 - Use public Simple Icons slugs through Shields.io SVG badges when a uniform appearance is more important than mixed logo tile styles.
 - Verify logo slugs and project usage; do not include a logo just to fill a row.
 - Keep the category labels as text and allow badges to wrap naturally on mobile.
+
+
+## Corrected Sakura integration rule
+- Do not insert a separate narrow animated strip between README sections; it reads as an unrelated banner/widget.
+- If the target is a GitHub Profile README, integrate blossom branches and falling petals into the existing hero SVG itself.
+- Use a recognizable five-petal cherry blossom motif for flowers and a tapered asymmetrical petal silhouette for falling petals; avoid symmetric heart-shaped silhouettes.
+- Stagger independent falling paths and durations. Keep resets outside the visible hero viewport so each cycle does not visibly snap.
+- Be explicit about the platform limitation: a GitHub README cannot reliably host a fixed, page-wide animated overlay because arbitrary CSS positioning and scripts are sanitized. A hero-integrated animated SVG is the reliable design compromise; a true full-page effect requires a separately hosted webpage.
