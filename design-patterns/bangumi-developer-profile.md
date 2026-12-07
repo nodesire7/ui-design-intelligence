@@ -57,3 +57,13 @@ These are third-party services. GHStats currently documents built-in themes such
 
 ## Focus section pattern
 For a developer profile with four broad disciplines, prefer a 2×2 grid of compact rows over a four-column fixed-width SVG infographic. Use individual 48–64px SVG icons and keep labels/descriptions as text so they remain readable on mobile. Limit each item to one heading and one short description. Avoid English subtitle + Chinese title + extra caption all competing for attention.
+
+
+## Profile activity and stats: avoid duplicate timelines
+- Prefer GitHub's native contribution calendar and Activity Overview as the canonical activity record.
+- Do not embed a second annual contribution heatmap or a second recent-activity timeline in the README unless it provides a distinct, necessary view.
+- Keep README stats concise: a small set of live repository/follower/star badges is sufficient.
+- Do not depend on one third-party SVG card service for the entire stats area. Check its public status page before adopting it.
+- If an external card API is degraded, remove the broken cards rather than stacking more providers. Use documented Shields.io GitHub endpoints for simple metrics, with restrained styling.
+- Keep technology categories in the Toolbox section; do not repeat the same tech logos again under About.
+- For the Focus section, use individual small SVG icons with text labels. Prefer a single-column list in Markdown if a 2-column HTML table makes mobile cells too narrow.
