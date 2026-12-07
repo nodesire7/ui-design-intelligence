@@ -109,3 +109,12 @@ For a developer profile with four broad disciplines, prefer a 2×2 grid of compa
 - Use a recognizable five-petal cherry blossom motif for flowers and a tapered asymmetrical petal silhouette for falling petals; avoid symmetric heart-shaped silhouettes.
 - Stagger independent falling paths and durations. Keep resets outside the visible hero viewport so each cycle does not visibly snap.
 - Be explicit about the platform limitation: a GitHub README cannot reliably host a fixed, page-wide animated overlay because arbitrary CSS positioning and scripts are sanitized. A hero-integrated animated SVG is the reliable design compromise; a true full-page effect requires a separately hosted webpage.
+
+
+## Motion placement rules for this profile
+Use motion only where it adds meaning or a natural sense of life:
+- **Hero:** the main sakura blossom branch and a small number of drifting petals. This is the primary ambient motion layer.
+- **Cinema project cover:** a slow, soft pulse around the play control to reinforce playback.
+- **PanIndex cover:** barely perceptible vertical drift on resource folders to suggest organized, active content.
+- **60s cover:** a subtle pulse on the progress/collection indicator to suggest an automated pipeline.
+Avoid animating section headers, technology badges, body text, statistics, or every decorative element. Keep motion low-amplitude, staggered, and continuous. The animation must not communicate a live operational status unless the data is actually live.
