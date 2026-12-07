@@ -118,3 +118,14 @@ Use motion only where it adds meaning or a natural sense of life:
 - **PanIndex cover:** barely perceptible vertical drift on resource folders to suggest organized, active content.
 - **60s cover:** a subtle pulse on the progress/collection indicator to suggest an automated pipeline.
 Avoid animating section headers, technology badges, body text, statistics, or every decorative element. Keep motion low-amplitude, staggered, and continuous. The animation must not communicate a live operational status unless the data is actually live.
+
+
+## Sakura illustration refinement
+- Use a five-petal flower with broad rounded lobes and a shallow distal cleft; avoid five ellipses that read as a generic star or a single heart-like silhouette.
+- Add a visible central stamen cluster with fine filaments and warm anthers.
+- Draw a restrained woody branch with a clear main bough, secondary twigs, and a few unopened buds so flowers look botanically attached rather than floating.
+- Vary blossom scale and rotation slightly; avoid identical repeated flower stamps.
+- Falling petals should be smaller than flowers, tapered with a shallow cleft, and have a visible midrib at low contrast.
+- Use several independent drifting paths with staggered start phases, gentle lateral drift, low-amplitude rotation, and spline easing.
+- Place the reset points outside the viewport so looping is not visible. Keep petals away from primary text.
+- Do not turn the whole hero into a flower wall; retain open negative space around the name and positioning statement.
