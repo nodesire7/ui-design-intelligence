@@ -129,3 +129,12 @@ Avoid animating section headers, technology badges, body text, statistics, or ev
 - Use several independent drifting paths with staggered start phases, gentle lateral drift, low-amplitude rotation, and spline easing.
 - Place the reset points outside the viewport so looping is not visible. Keep petals away from primary text.
 - Do not turn the whole hero into a flower wall; retain open negative space around the name and positioning statement.
+
+
+## Realistic Sakura asset strategy
+- When a hand-drawn SVG reads as an icon rather than a botanical subject, switch to a licensed botanical illustration instead of adding more primitive paths.
+- Current profile hero uses the FreeSVG/OpenClipart pink cherry blossom branch preview asset: https://freesvg.org/pink-cherry-blossom-branch
+- Asset page states CC0 / public domain; source image URL: https://freesvg.org/img/1553444947.png
+- Keep the branch illustration static and animate only a few independent loose petals. This preserves the flower's fine detail and avoids making the whole branch wobble.
+- Place the botanical artwork on the right side of the hero and protect the left-side identity text with clear negative space.
+- Verify that GitHub's SVG sanitizer permits the nested external image reference. If it does not, vendor the CC0 SVG/PNG file into the repository and reference it locally; do not silently fall back to the previous geometric flower.
