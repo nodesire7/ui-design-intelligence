@@ -138,3 +138,12 @@ Avoid animating section headers, technology badges, body text, statistics, or ev
 - Keep the branch illustration static and animate only a few independent loose petals. This preserves the flower's fine detail and avoids making the whole branch wobble.
 - Place the botanical artwork on the right side of the hero and protect the left-side identity text with clear negative space.
 - Verify that GitHub's SVG sanitizer permits the nested external image reference. If it does not, vendor the CC0 SVG/PNG file into the repository and reference it locally; do not silently fall back to the previous geometric flower.
+
+
+## Pure-SVG botanical sakura implementation
+- When the deliverable is explicitly SVG, keep the entire flower illustration vector-native. Do not call image generation or embed remote PNG/JPEG assets.
+- Construct blossoms from five independently rotated organic petal paths with subtle scallops, translucent gradients, low-contrast veins, central stamens and warm anthers.
+- Add a tapered branch, secondary twigs, buds, and a restrained number of leaves to establish botanical structure.
+- Use a separate small loose-petal path for motion; do not animate the full branch or flower clusters.
+- Use low-amplitude independent falling paths with staggered durations and infinite loops. Keep the text-safe area clear.
+- Verify the actual SVG file has no external raster image references before publishing.
