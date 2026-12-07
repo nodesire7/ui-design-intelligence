@@ -78,3 +78,26 @@ For a developer profile with four broad disciplines, prefer a 2×2 grid of compa
 - Avoid a dense wall of logos, skill-level meters, and decorative progress bars.
 - Use a custom section-heading SVG if it adds identity, but keep all technology names as text so they wrap naturally on mobile.
 - Verify every external icon URL before committing.
+
+
+## Project subject covers and detail
+- Treat each featured project as a curated subject, not a generic equal-size feature card.
+- Give each project an original cover illustration that communicates its actual product category and interface: media discovery/player, resource dashboard, or automation/news publishing.
+- Keep cover dimensions and visual grammar consistent while giving each project a distinct pastel accent.
+- The project copy should state what it does, what value it provides, and the real product/source links.
+- Include a short technology line only when verified from the project's own README or source. Do not invent stack items or claim proficiency levels.
+- Keep one primary product link and one source link; avoid repeating the same project again in multiple lists.
+
+## Seamless Sakura animation on GitHub
+- Use a small, transparent SVG with SMIL `<animateTransform>`; GitHub sanitization removes scripts and CSS animation, while SMIL animation is supported in SVG images.
+- Stagger each petal's start time and vary duration/drift to avoid mechanical synchronized movement.
+- Loop each petal from above the visible viewport to below it, so the reset occurs off-canvas and does not create a visible jump.
+- Keep motion subtle, decorative, low-contrast, and lightweight. Do not animate text or essential controls.
+- Verify the SVG in a real browser and on GitHub's rendered README; do not infer animation playback solely from XML validity.
+
+## Technology toolbox visual consistency
+- Keep technology logos and names in one consistent badge language (same height, radius, palette, and spacing).
+- Group badges by actual role: languages, application development, data/search, infrastructure/delivery.
+- Use public Simple Icons slugs through Shields.io SVG badges when a uniform appearance is more important than mixed logo tile styles.
+- Verify logo slugs and project usage; do not include a logo just to fill a row.
+- Keep the category labels as text and allow badges to wrap naturally on mobile.
