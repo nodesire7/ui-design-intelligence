@@ -23,11 +23,11 @@ Use real, refreshable sources rather than hard-coded contribution counts or fabr
 
 Potential embeds:
 - GitHub contribution chart: `https://ghchart.rshah.org/{hex-color}/{username}`
-- GHStats profile card: `https://ghstats.dev/api/card?username={username}&theme=sakura`
-- GHStats language card: `https://ghstats.dev/api/langs?username={username}&theme=sakura&layout=bar`
+- GHStats profile card: `https://ghstats.dev/api/card?username={username}&theme=default&bg=fffafd&text=514652&title_color=d86f92&icon_color=e88eaa&border_color=f3dce5`
+- GHStats language card: `https://ghstats.dev/api/langs?username={username}&theme=default&layout=bar&bg=fffafd&text=514652&title_color=d86f92&border_color=f3dce5`
 - GHStats activity sparkline: `https://ghstats.dev/api/sparkline?username={username}&days=30`
 
-These are third-party services. Verify availability periodically, link to provider documentation/source, and consider self-hosting or GitHub Actions-generated SVGs if uptime, privacy, or rate limits become important. Do not assume private contributions are public; GitHub profile visibility settings control that. GitHub contribution attribution follows GitHub's contribution rules.
+These are third-party services. GHStats currently documents built-in themes such as Default, Light, Radical, Tokyo Night, Dracula, Nord, Gruvbox, Catppuccin, Ocean, Sunset, Forest, Midnight, Night Owl, Solarized, Ayu, Rose Pine, Kanagawa, and Material Palenight; `sakura` is not a documented built-in theme. Use `theme=default` with custom pink color overrides for a sakura palette. Verify availability periodically, link to provider documentation/source, and consider self-hosting or GitHub Actions-generated SVGs if uptime, privacy, or rate limits become important. Do not assume private contributions are public; GitHub profile visibility settings control that. GitHub contribution attribution follows GitHub's contribution rules.
 
 ## SVG guidance
 - Use SVG for original illustration, section identity, and compact diagrams.
@@ -53,3 +53,7 @@ These are third-party services. Verify availability periodically, link to provid
 - PandaBangumi usage/design article: https://www.himiku.com/archives/pandabangumi.html
 - GitHub profile contributions: https://docs.github.com/en/account-and-profile/concepts/contributions-on-your-profile
 - GHStats: https://github.com/rowkavdev/GitHub-profile-stats
+
+
+## Focus section pattern
+For a developer profile with four broad disciplines, prefer a 2×2 grid of compact rows over a four-column fixed-width SVG infographic. Use individual 48–64px SVG icons and keep labels/descriptions as text so they remain readable on mobile. Limit each item to one heading and one short description. Avoid English subtitle + Chinese title + extra caption all competing for attention.
