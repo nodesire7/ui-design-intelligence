@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-20 — 2026-W51 research
+- Published [weekly bilingual report](reports/2026-W51-ui-design-research.md) on region ownership, responsive re-composition, dashboard density and evidence quality.
+- Added [responsive grid and open-source admin layouts](research/2026-w51-responsive-grid-and-admin-layouts.md), covering shadcn-admin, Square UI and official MUI layout APIs.
+- Added [region-first responsive dashboards](design-patterns/region-first-responsive-dashboards.md) pattern with responsive and accessibility acceptance checks.
+- Reviewed current CSS Design Awards and 2026 Webby award records, plus Dribbble and Behance concept references; clearly separated production evidence from portfolio claims.
+- Recorded source URLs and access date (2026-12-20). No proprietary assets copied.
+- Independent browser screenshots, real interaction, responsive rendering and assistive-technology tests remain pending; the report does not claim those checks passed.
+
 ## 2026-12-13 — 2026-W50 research
 - Published [weekly bilingual report](reports/2026-W50-ui-design-research.md) covering nine public cases across the requested domains.
 - Added [Linear refresh case](research/2026-w50-linear-interface-refresh.md) and [task-first density pattern](design-patterns/task-first-density-and-disclosure.md).
