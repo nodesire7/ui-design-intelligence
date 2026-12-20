@@ -4,7 +4,7 @@
 - Published [weekly bilingual report](reports/2026-W51-ui-design-research.md) on region ownership, responsive re-composition, dashboard density and evidence quality.
 - Added [responsive grid and open-source admin layouts](research/2026-w51-responsive-grid-and-admin-layouts.md), covering shadcn-admin, Square UI and official MUI layout APIs.
 - Added [region-first responsive dashboards](design-patterns/region-first-responsive-dashboards.md) pattern with responsive and accessibility acceptance checks.
-- Reviewed current CSS Design Awards and 2026 Webby award records, plus Dribbble and Behance concept references; clearly separated production evidence from portfolio claims.
+- Reviewed current CSS Design Awards and 2026 Webby award records, plus Dribbble and Behance concept references; clearly separated production evidence from portfolio claims. Added verified Steam, Epic Games Store and Docusign product-surface notes.
 - Recorded source URLs and access date (2026-12-20). No proprietary assets copied.
 - Independent browser screenshots, real interaction, responsive rendering and assistive-technology tests remain pending; the report does not claim those checks passed.
 
