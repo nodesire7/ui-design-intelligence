@@ -231,3 +231,49 @@ All links below were accessed 2026-12-20. Award and portfolio descriptions are c
 - shadcn-admin and Square UI need task-based demo audits, including table density, filter persistence, focus and empty/error states. / 需对开源模板进行任务型审计。
 - Dribbble/Behance concept designs need implementation evidence before being treated as reusable product patterns. / 概念作品需补实现证据。
 - No CSS Design Awards or Webby winner was treated as automatically accessible or usable. / 未把获奖等同于无障碍或可用性通过。
+
+
+## 11. Additional verified product surfaces / 补充验证的产品界面
+
+### Steam Store — dense catalog, explicit comparison facets / Steam：高密度目录与明确筛选维度
+
+Evidence: public Steam search and advanced search pages retrieved 2026-12-20. / 证据：2026-12-20 检索的 Steam 搜索与高级搜索页面。
+
+- Information architecture: search results expose sort choices such as relevance, release date, name, price and user reviews. Filters cover product type, player modes, features, operating systems, languages and accessibility-related game features. / 搜索结果支持相关性、日期、名称、价格和评价排序；筛选覆盖产品类型、玩家模式、功能、系统、语言与部分无障碍特性。
+- Layout/density: catalog pages necessarily carry high information density because users compare many products. The correct design goal is not to remove filters, but to keep the filter taxonomy scannable and selected criteria understandable. / 游戏目录需要高密度比较，重点不是删除筛选，而是让筛选分类可扫描、已选条件可理解。
+- Typography/color/spacing: the retrieved text confirms labels and categories but not computed typography, color contrast or spacing. / 页面文本可验证标签和分类，无法验证实际字号、对比度和间距。
+- Interaction: sorting and multi-dimensional filtering are explicit. Search suggestions and tag/category discovery are described in Steam's 2023 official search update; current keyboard and mobile behavior were not independently tested. / 排序与多维筛选明确；官方 2023 更新描述了搜索建议和标签/分类发现，当前键盘与移动端未实测。
+- Responsive: Steam says search improvements are also available in mobile web and app, but this report did not independently test current responsive rendering. / 官方说明移动网页与 App 支持相关搜索改进，本期未独立验收响应式。
+- Strength: comparison facets map to real purchase/discovery decisions. / 优点：筛选维度对应真实发现与购买决策。
+- Weakness: the taxonomy is extensive; inexperienced users may face filter overload. / 缺点：筛选分类很长，新用户可能感到负担。
+- Reusable: separate broad browse categories from precise filters; expose active filter chips and a clear reset path; prioritize high-impact facets first. / 可复用：浏览分类与精细筛选分层；显示已选条件和重置入口；高价值筛选优先。
+- Not suitable: copying Steam's density into a low-frequency enterprise form or editorial homepage. / 不适用：不可把游戏目录密度直接套入低频后台表单或内容首页。
+
+Sources: https://store.steampowered.com/search/main.php ; https://store.steampowered.com/search/index.shtml ; https://store.steampowered.com/news/posts/?enddate=1687393980
+
+### Epic Games Store — filter taxonomy as product discovery / Epic：以筛选分类组织游戏发现
+
+Evidence: public Browse page and official support articles on search and filters, retrieved 2026-12-20. / 证据：Epic Games Store 浏览页及官方筛选帮助文档。
+
+- IA: Browse separates popular genres from filters for keywords, events, price, genre, features, types, platform and subscription. / 浏览页把热门类型与关键词、活动、价格、类型、功能、产品类型、平台和订阅筛选区分。
+- Layout: browse taxonomy helps exploration; filter groups narrow the result set. This separation prevents the user from needing to understand every filter before seeing content. / 浏览分类负责启发探索，筛选负责缩小结果集。
+- Interaction: official help explains keyword, event, price, genre and feature filters. / 官方帮助说明关键词、活动、价格、类型和功能筛选。
+- Weakness: the filter list is long; on narrow screens, the filter panel's open/close state and selected count need clear feedback. This is a design risk, not a confirmed defect. / 筛选很长，小屏需清楚显示面板状态和已选数量；这是待验风险。
+- Reusable: show high-frequency filters first, group the rest, preserve selections when users return from a product detail page. / 可复用：高频筛选优先，低频折叠，返回详情后保留条件。
+
+Sources: https://store.epicgames.com/browse?lang=en-US ; https://www.epicgames.com/help/c-32735058/c-Trending_0/how-to-use-filters-in-the-epic-games-store-a26699735 ; https://www.epicgames.com/help/c-32735058/c-31292734/how-do-i-find-a-game-in-the-epic-games-store-a24207506
+
+### Docusign — task-first homepage refresh / Docusign：任务优先的首页改版
+
+Evidence: official December 15, 2026 eSignature release notes and 2026 Webby Best Practices winner record. / 证据：2026-12-15 官方版本说明及 2026 Webby Best Practices 获奖记录。
+
+- Layout/hierarchy: official rollout describes bringing key account information forward, dynamic overview counters, up to three recommended actions and a Tasks widget showing recently assigned tasks. / 官方说明把账户信息、动态概览计数、最多三个推荐操作与待办组件前置。
+- Content restraint: profile photo and signature image are removed from the homepage and moved to Manage Profile. This is a useful example of relocating low-frequency personalization content away from the task surface. / 头像与签名图片从首页移至个人资料管理，减少低频内容对任务区的干扰。
+- Interaction: overview counters use a 30-day window instead of six months; task visibility avoids an extra navigation step into Action Required. / 概览计数改为近 30 天；任务直接呈现，减少额外点击。
+- Strength: homepage information is selected around what a user needs immediately after login. / 优点：首页围绕登录后的即时任务组织。
+- Weakness/tradeoff: recommended actions that change based on prior choices can reduce predictability; the user needs a stable path to the full action list. / 风险：推荐操作随行为变化可能降低可预测性，需保留完整操作入口。
+- Motion/responsive: not described in the cited release note; no independent browser test. / 动效和响应式未被来源说明，未实测。
+- Reusable: move profile decoration out of task-critical space; show assigned work and next actions before broad activity metrics. / 可复用：个人装饰退出任务区；待办与下一步优先于宽泛活动数据。
+
+Sources: https://support.docusign.com/s/document-item?_LANG=enus&anchor=xvj1728656455508__section_mfq_xld_ddc&bundleId=mapdbdc110b-42e6-4b61-9a85-d607b5c9c901&language=fr&topicId=cona546c4df-1d09-410b-90eb-dcd958efe1df.html ; https://support.docusign.com/s/document-item?_LANG=enus&bundleId=mapdbdc110b-42e6-4b61-9a85-d607b5c9c901&language=en_US&topicId=cona546c4df-1d09-410b-90eb-dcd958efe1df.html ; https://winners.webbyawards.com/2026/websites-mobile-sites/features-design/best-practices/372657/docusign
+
