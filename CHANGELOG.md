@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27 — 2026-W52 research
+- Published [weekly bilingual report](reports/2026-W52-ui-design-research.md) with six main cases and additional concept/award discovery references.
+- Added [itch.io catalog discovery](research/2026-w52-itchio-catalog-discovery.md) and [visible query scope and reversible discovery](design-patterns/visible-query-scope-and-reversible-discovery.md).
+- Reviewed GitHub, official Umami and Carbon documentation, public itch.io, Pentagram, The Rechabite and DEScycle surfaces, Awwwards, CSSDA, Webby, Dribbble and Behance. Sources accessed 2026-12-27; no proprietary assets copied.
+- Local DNS resolution failed for two production URLs. Rendered visual, responsive, keyboard, motion and authenticated interaction checks remain pending.
+
 ## 2026-12-20 — 2026-W51 research
 - Published [weekly bilingual report](reports/2026-W51-ui-design-research.md) on region ownership, responsive re-composition, dashboard density and evidence quality.
 - Added [responsive grid and open-source admin layouts](research/2026-w51-responsive-grid-and-admin-layouts.md), covering shadcn-admin, Square UI and official MUI layout APIs.
