@@ -20,10 +20,10 @@ Information restraint, meaningful whitespace, clear interaction, shallow hierarc
 
 ## Latest weekly research / 最新周度研究
 
-- **2026-W51 (Dec 14–20):** [Making density legible: region ownership, visual rhythm and real tasks / 让信息密度可控：区域职责、主次节奏与真实任务](reports/2026-W51-ui-design-research.md)
-- New research: [Responsive grid and open-source admin layouts](research/2026-w51-responsive-grid-and-admin-layouts.md)
-- New pattern: [Region-first responsive dashboards](design-patterns/region-first-responsive-dashboards.md)
-- Previous report: [2026-W50](reports/2026-W50-ui-design-research.md)
+- **2026-W52 (Dec 21–27):** [Task-preserving discovery, filters and motion / 让筛选、搜索与动效服务于任务](reports/2026-W52-ui-design-research.md)
+- New research: [itch.io catalog discovery](research/2026-w52-itchio-catalog-discovery.md)
+- New pattern: [Visible query scope and reversible discovery](design-patterns/visible-query-scope-and-reversible-discovery.md)
+- Previous reports: [2026-W51](reports/2026-W51-ui-design-research.md) · [2026-W50](reports/2026-W50-ui-design-research.md)
 
 ## Weekly cadence
 Sunday 10:00 Asia/Shanghai. A real scheduler and authorized GitHub write access are required; the repository alone does not run research automatically.
